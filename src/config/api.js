@@ -6,7 +6,7 @@
 // API基础URL配置
 export const apiConfig = {
   // 后端API基础URL
-  baseURL: 'http://localhost:8080',
+  baseURL: 'http://101.200.137.199:8080',
 }
 
 export const aiChatConfig = {
